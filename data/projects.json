@@ -1,0 +1,23 @@
+[
+	{
+		"title": "Signing PIN Creation Bug Investigation",
+		"description": "Investigated and validated a critical bug in the PIN creation process.",
+		"role": "QA Tester",
+		"tools": ["Jira", "Postman", "Browser DevTools"],
+		"contributions": "Identified root cause, documented steps to reproduce, and validated the fix."
+	},
+	{
+		"title": "Therapist Settings SSR Failure Testing",
+		"description": "Tested and reported issues with server-side rendering of therapist settings.",
+		"role": "QA Tester",
+		"tools": ["GitHub", "Postman", "Browser DevTools"],
+		"contributions": "Reported SSR failure scenarios and ensured proper rendering post-fix."
+	},
+	{
+		"title": "Standardized Measures UI Bug Validation",
+		"description": "Validated UI bugs in the standardized measures module.",
+		"role": "QA Tester",
+		"tools": ["Jira", "GitHub", "Browser DevTools"],
+		"contributions": "Documented UI inconsistencies and verified fixes."
+	}
+]

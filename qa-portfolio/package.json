@@ -1,0 +1,33 @@
+{
+  "name": "qa-portfolio",
+  "version": "1.0.0",
+  "description": "A modern portfolio website for a Quality Assurance Engineer, showcasing skills, projects, and experience.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "nextjs",
+    "portfolio",
+    "quality-assurance",
+    "tailwindcss"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "tailwindcss": "^3.0.0",
+    "postcss": "^8.0.0",
+    "autoprefixer": "^10.0.0",
+    "framer-motion": "^4.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^7.0.0",
+    "eslint-config-next": "^11.0.0"
+  }
+}
